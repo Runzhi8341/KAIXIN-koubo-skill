@@ -1,0 +1,26 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="520" rx="24" fill="#F8FAFC"/>
+  <text x="600" y="74" font-family="Arial, sans-serif" font-size="40" font-weight="800" fill="#111827" text-anchor="middle">文案生成流程</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="70" y="150" width="170" height="120" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+    <text x="155" y="202" font-size="24" font-weight="800" fill="#111827" text-anchor="middle">主题</text>
+    <text x="155" y="238" font-size="18" fill="#475569" text-anchor="middle">产品/工具/新闻</text>
+    <path d="M250 210h82" stroke="#FF5A3D" stroke-width="8" stroke-linecap="round"/>
+    <path d="M320 190l34 20-34 20" fill="#FF5A3D"/>
+    <rect x="354" y="150" width="170" height="120" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+    <text x="439" y="202" font-size="24" font-weight="800" fill="#111827" text-anchor="middle">钩子</text>
+    <text x="439" y="238" font-size="18" fill="#475569" text-anchor="middle">情绪化开场</text>
+    <path d="M534 210h82" stroke="#FFD166" stroke-width="8" stroke-linecap="round"/>
+    <path d="M604 190l34 20-34 20" fill="#FFD166"/>
+    <rect x="638" y="150" width="170" height="120" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+    <text x="723" y="202" font-size="24" font-weight="800" fill="#111827" text-anchor="middle">展开</text>
+    <text x="723" y="238" font-size="18" fill="#475569" text-anchor="middle">案例/功能/数据</text>
+    <path d="M818 210h82" stroke="#06B6D4" stroke-width="8" stroke-linecap="round"/>
+    <path d="M888 190l34 20-34 20" fill="#06B6D4"/>
+    <rect x="922" y="150" width="208" height="120" rx="18" fill="#111827"/>
+    <text x="1026" y="202" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">成片文案</text>
+    <text x="1026" y="238" font-size="18" fill="#D1D5DB" text-anchor="middle">标题 + 口播 + 标签</text>
+    <rect x="252" y="344" width="696" height="76" rx="38" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+    <text x="600" y="392" font-size="23" font-weight="700" fill="#111827" text-anchor="middle">更绝的是 · 更牛的是 · 问题来了 · 关注开心，跟上节奏</text>
+  </g>
+</svg>

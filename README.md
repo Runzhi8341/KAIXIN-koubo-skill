@@ -1,5 +1,7 @@
 # KAIXIN Koubo Skill
 
+![KAIXIN Koubo Skill Banner](assets/banner.svg)
+
 开心短视频口播文案生成器 Skill，用来模仿“开心”类抖音/视频号科技博主风格，生成适合短视频发布的口播文案、标题和话题标签。
 
 ## 适合场景
@@ -11,6 +13,8 @@
 
 ## 风格特点
 
+![文案生成流程](assets/workflow.svg)
+
 - 情绪化开场，先抓住注意力
 - 口语化表达，像真人在镜头前说话
 - 反转叙事，制造“万万没想到”的感觉
@@ -21,6 +25,10 @@
 
 ```text
 .
+├── assets/
+│   ├── banner.svg
+│   ├── output-structure.svg
+│   └── workflow.svg
 ├── SKILL.md
 ├── references/
 │   ├── examples.md
@@ -50,10 +58,11 @@
 
 ## 输出建议
 
+![推荐输出结构](assets/output-structure.svg)
+
 生成内容通常包含：
 
 - 爆款标题
 - 30-60 秒口播文案
 - 结尾行动召唤
 - 2-5 个话题标签
-

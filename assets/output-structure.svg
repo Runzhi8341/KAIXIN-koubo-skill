@@ -1,0 +1,16 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="520" rx="24" fill="#111827"/>
+  <text x="600" y="72" font-family="Arial, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF" text-anchor="middle">推荐输出结构</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="95" y="128" width="1010" height="76" rx="18" fill="#FF5A3D"/>
+    <text x="130" y="177" font-size="28" font-weight="800" fill="#FFFFFF">01 爆款标题</text>
+    <text x="890" y="177" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">25-35 字 + 话题标签</text>
+    <rect x="95" y="228" width="1010" height="76" rx="18" fill="#FFD166"/>
+    <text x="130" y="277" font-size="28" font-weight="800" fill="#111827">02 口播正文</text>
+    <text x="890" y="277" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">30-60 秒 · 200-400 字</text>
+    <rect x="95" y="328" width="1010" height="76" rx="18" fill="#06B6D4"/>
+    <text x="130" y="377" font-size="28" font-weight="800" fill="#FFFFFF">03 行动召唤</text>
+    <text x="890" y="377" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">关注 · 评论 · 入口引导</text>
+    <text x="600" y="462" font-size="24" font-weight="700" fill="#D1D5DB" text-anchor="middle">让内容先有情绪，再有信息，最后给观众一个动作</text>
+  </g>
+</svg>
